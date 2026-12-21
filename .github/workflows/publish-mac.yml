@@ -140,13 +140,13 @@ jobs:
 
       # -----------------------------------------------------------------------
       # 3. Set up Node.js
-      #    Using Node 20 LTS. If the source repo ships an .nvmrc, you can
+      #    Using Node 22.22.2 to satisfy native build dependency engines. If the source repo ships an .nvmrc, you can
       #    switch to: node-version-file: 'source-app/.nvmrc'
       # -----------------------------------------------------------------------
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22.22.2'
           cache: 'npm'
           cache-dependency-path: source-app/package-lock.json
 
