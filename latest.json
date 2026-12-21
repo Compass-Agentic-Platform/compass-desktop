@@ -6,12 +6,6 @@
   "mandatory": false,
   "prerelease": false,
   "platforms": {
-    "darwin-arm64": {
-      "url": "https://github.com/Compass-Agentic-Platform/compass-desktop/releases/download/v1.0.26/Compass-Desktop-1.0.26-mac-arm64.zip",
-      "sha256": "517110f0c0fe9a0ec5231601396836d198a2a5b7c0374253aed9641d1ad04e2f",
-      "size": 149401710,
-      "filename": "Compass-Desktop-1.0.26-mac-arm64.zip"
-    },
     "win32-x64": {
       "url": "https://github.com/Compass-Agentic-Platform/compass-desktop/releases/download/v1.0.26/Compass-Desktop-1.0.26-setup.exe",
       "sha256": "c491d2dc9caf9cfc679f8685d72f2c58ee4ce92082c2e54e2a63ccf6f9f18fc3",
